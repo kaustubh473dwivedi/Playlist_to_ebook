@@ -1,0 +1,18 @@
+sentence-transformers>=3.0.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+# openai-whisper
+faster-whisper
+deepmultilingualpunctuation
+youtube-transcript-api
+yt-dlp
+# chardet 
+requests==2.32.3 
+urllib3==1.26.18 
+charset-normalizer==3.3.2
+# conda install -c conda-forge ffmpeg
+flask==2.3.2
+torch>=2.0.0         
+tqdm>=4.66.0
+weasyprint 
+markdown
